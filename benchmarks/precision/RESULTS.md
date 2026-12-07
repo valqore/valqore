@@ -134,6 +134,83 @@ Four changes would move the number more than any rule edit:
 3. **A fact about the publisher belongs to the scan, not to every resource.**
 4. **Deduplicate before display.** Four rules, one digest.
 
+## Re-run two weeks later: not one number moved
+
+The run above was engine v1.19.0 on 22 November. This is **v1.20.1** on
+6 December, the same three commits, the same default `valqore evaluate`.
+
+| | 22 Nov | 6 Dec | engine errors | no-data | not-declared |
+|---|---:|---:|---:|---:|---:|
+| microservices-demo | 1,936 | **1,936** | 22 → 22 | 189 → 189 | 445 → 445 |
+| argo-cd | 3,172 | **3,172** | 12 → 12 | 378 → 378 | 725 → 725 |
+| terraform-aws-vpc | 17 | **17** | 0 → 0 | 1 → 1 | 0 → 0 |
+
+Identical, and that cuts both ways.
+
+The measurement is **reproducible**: pinned commits, a pinned engine and
+mechanical bucketing give the same numbers a fortnight later, so when these
+figures move it will be the engine that moved. The Terraform scan also still
+runs, which two weeks ago it could not do at all.
+
+And **none of the four changes this page asked for has shipped.** Errors are
+still rendered as findings. "No data available" still arrives as FAIL when a
+`NOT_ASSESSED` outcome already exists. One fact about the publisher is still
+reported fifty-one times. Four rules still report one unpinned digest. We wrote
+the list and then did not act on it; 1,425 of argo-cd's 3,172 findings are
+still not findings. Publishing the same numbers again is the part of this we
+can at least do honestly.
+
+## We measured a fix for the noise, and it was a bad fix
+
+Every finding already carries a `details.reachability` block —
+`internet_exposed`, `reachable_from_entry`, `high_value_target`,
+`blast_radius`, `priority`. The plan was to use it: demote
+`priority: internal` with `blast_radius: 0` out of the default view, and let a
+large share of the noise fall away without editing a single rule.
+
+Measured first. That is the only reason it is not in the product:
+
+| | findings | the filter would hide | |
+|---|---:|---:|---|
+| microservices-demo | 1,936 | **0** (0.0%) | the repository where the noise is worst |
+| argo-cd | 3,172 | **518** (16.3%) | including 9 CRITICAL and 127 HIGH |
+| terraform-aws-vpc | 17 | **17** (100%) | including `AWS-163`, the only true positive on this page |
+
+It does nothing where the noise is and hides everything where the precision is.
+Two lines explain it, and the findings prove it themselves — a reachability
+block is attached only to a resource that is a node in the graph, and
+`blast_radius` is the size of that node's connected component minus itself, so
+a zero means the node has no edges at all.
+
+**`priority: internal` describes the scan, not the resource.** Reachability is
+computed from an entry point, and with no entry point in the graph nothing is
+reachable from one, so every node falls through to `internal`. Neither
+`argo-cd/manifests/install.yaml` nor a Terraform module declares an internet
+entry point, so **every finding in both is labelled `internal`** — 29 of 29
+nodes and 3 of 3. Only microservices-demo has an entry point, and there the
+labels are `exposed` and `reachable`, which is why the filter matches nothing.
+The field records whether we found a front door; it does not rank findings
+inside a scan.
+
+**`blast_radius: 0` means "no edges touch this node", not "harmless".** An
+isolated resource and a resource whose relationships were never modelled give
+the same zero. All three Terraform nodes are edgeless. On microservices-demo
+every node reports `11` — twelve resources and no NetworkPolicies, so each
+reaches the other eleven. That is correct, and it is also constant, and a field
+that is constant across a scan cannot order anything within it.
+
+The failure mode is the one worth naming: **a missing signal read as a safe
+value.** The filter would have hidden the single correct Terraform finding while
+reporting a 16.3% reduction on argo-cd, and the reduction would have looked
+like progress. The 2,057 "real" findings on argo-cd would all still be there.
+
+What the block is genuinely good for has not changed: on a repository that does
+have an entry point, `exposed` and `reachable` are real triage signal, and
+microservices-demo's 21 `exposed` findings are a defensible first page. What it
+cannot carry is a default filter — because two of these three repositories
+yield no entry point at all, and `reachability` has no field that says whether
+the signal was measured.
+
 ## Reproducing this
 
 ```bash
@@ -145,9 +222,20 @@ valqore evaluate microservices-demo/kubernetes-manifests -o json > a.json
 valqore evaluate argo-cd/manifests/install.yaml           -o json > b.json
 valqore evaluate terraform-aws-vpc --iac terraform        -o json > c.json
 
-python benchmarks/precision/triage.py a.json microservices-demo
-python benchmarks/precision/summarise.py a.json microservices-demo
+python benchmarks/precision/triage.py       a.json microservices-demo
+python benchmarks/precision/summarise.py   a.json microservices-demo
+python benchmarks/precision/reachability.py a.json microservices-demo
 ```
+
+`reachability.py` prints the demotion table above. All three read only the
+saved JSON, so none of them needs the network again.
+
+`git fetch` wants full SHAs, so resolve each short one with
+`gh api repos/OWNER/REPO/commits/<short> --jq .sha`. On Windows, checking
+out argo-cd fails on unrelated test fixtures longer than MAX_PATH;
+`manifests/install.yaml` still lands, and comparing `git rev-parse
+FETCH_HEAD:manifests/install.yaml` with `git hash-object` on the working
+file confirms the bytes are the pinned ones.
 
 Commits are pinned in the table above, so the corpus is fixed even though the
 repositories move. Counts will drift as rules change; the method will not.
@@ -157,4 +245,6 @@ If your own numbers differ from ours, we would rather hear it than not —
 
 ---
 
-Run 2026-11-22 · engine v1.19.0 · Windows 11, Python 3.13.
+First run 2026-11-22 · engine v1.19.0. Re-run 2026-12-06 ·
+engine v1.20.1 · same pinned commits, identical counts ·
+Windows 11, Python 3.13.
