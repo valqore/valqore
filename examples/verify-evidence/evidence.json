@@ -1,6 +1,6 @@
 {
-  "valqore_evidence_bundle": "1",
-  "engine_version": "1.21.5",
+  "valqore_evidence_bundle": "2",
+  "engine_version": "1.22.1",
   "ruleset_hash": "sha256:a15fe7c2035ffe65eaea5320705fc827ee10c31316a78d1ab709e4cbf71ab07a",
   "inputs": {
     "manifests": [
@@ -3164,7 +3164,7 @@
       "Art.28.4": "FAIL",
       "Art.28.8": "PASS",
       "Art.28-44": "FAIL",
-      "Art.45": "PASS"
+      "Art.45": "NOT_ASSESSED"
     },
     "eu_ai_act": {
       "Art.9": "PASS",
@@ -3191,14 +3191,14 @@
       "CM-6": "FAIL",
       "SC-6": "FAIL",
       "SC-7": "PASS",
-      "SC-8": "PASS",
-      "SC-28": "PASS",
+      "SC-8": "NOT_ASSESSED",
+      "SC-28": "NOT_ASSESSED",
       "SI-4": "PASS",
       "SI-7": "PASS",
       "CP-9": "PASS"
     },
     "gdpr": {
-      "Art.25": "PASS",
+      "Art.25": "NOT_ASSESSED",
       "Art.32": "FAIL",
       "Art.30": "PASS",
       "Art.35": "PASS",
@@ -3209,9 +3209,9 @@
       "164.312(a)(1)": "FAIL",
       "164.312(b)": "PASS",
       "164.312(c)(1)": "PASS",
-      "164.312(e)(1)": "PASS",
+      "164.312(e)(1)": "NOT_ASSESSED",
       "164.308(a)(7)": "PASS",
-      "164.312(a)(2)(iv)": "PASS",
+      "164.312(a)(2)(iv)": "NOT_ASSESSED",
       "164.312(d)": "PASS"
     },
     "iso27001": {
@@ -3222,7 +3222,7 @@
       "A.8.14": "PASS",
       "A.8.15": "PASS",
       "A.8.20": "PASS",
-      "A.8.24": "PASS"
+      "A.8.24": "NOT_ASSESSED"
     },
     "iso_42001": {
       "4.1": "PASS",
@@ -3257,7 +3257,7 @@
     "nist_csf": {
       "ID.AM": "PASS",
       "PR.AC": "FAIL",
-      "PR.DS": "PASS",
+      "PR.DS": "NOT_ASSESSED",
       "PR.IR": "PASS",
       "DE.CM": "PASS",
       "RC.RP": "PASS"
@@ -3290,7 +3290,7 @@
       "MCP03:2025": "PASS",
       "MCP04:2025": "PASS",
       "MCP05:2025": "PASS",
-      "MCP06:2025": "PASS",
+      "MCP06:2025": "NOT_ASSESSED",
       "MCP07:2025": "PASS",
       "MCP08:2025": "PASS",
       "MCP09:2025": "PASS",
@@ -3299,33 +3299,33 @@
     "pci_dss": {
       "Req.1": "PASS",
       "Req.2": "FAIL",
-      "Req.3": "PASS",
-      "Req.4": "PASS",
+      "Req.3": "NOT_ASSESSED",
+      "Req.4": "NOT_ASSESSED",
       "Req.6": "PASS",
-      "Req.7": "PASS",
+      "Req.7": "NOT_ASSESSED",
       "Req.10": "PASS"
     },
     "pqc_migration": {
       "CNSA2.NSS": "PASS",
-      "CNSA2.SIG": "PASS",
-      "CNSA2.KEM": "PASS",
-      "CNSA2.SYM": "PASS",
-      "CNSA2.TLS": "PASS",
+      "CNSA2.SIG": "NOT_ASSESSED",
+      "CNSA2.KEM": "NOT_ASSESSED",
+      "CNSA2.SYM": "NOT_ASSESSED",
+      "CNSA2.TLS": "NOT_ASSESSED",
       "CNSA2.AT-REST": "PASS",
-      "CNSA2.AGILITY": "PASS"
+      "CNSA2.AGILITY": "NOT_ASSESSED"
     },
     "soc2": {
-      "CC1.1": "PASS",
+      "CC1.1": "NOT_ASSESSED",
       "CC6.1": "FAIL",
-      "CC6.2": "PASS",
-      "CC6.3": "PASS",
+      "CC6.2": "NOT_ASSESSED",
+      "CC6.3": "NOT_ASSESSED",
       "CC6.6": "PASS",
-      "CC6.7": "PASS",
+      "CC6.7": "NOT_ASSESSED",
       "CC7.2": "PASS",
       "CC8.1": "PASS",
       "A1.1": "FAIL",
       "A1.2": "PASS",
-      "C1.1": "PASS"
+      "C1.1": "NOT_ASSESSED"
     },
     "sr_11_7": {
       "MRM-001": "FAIL",
@@ -3340,6 +3340,7 @@
       "MRM-RFI-REPRODUCIBILITY": "PASS"
     }
   },
+  "control_semantics": "evidence-required",
   "summary": {
     "total": 517,
     "passed": 416,
@@ -3353,7 +3354,7 @@
     "kind": "kubernetes",
     "label": "pod.yaml"
   },
-  "created_at": "2026-12-14T21:32:10.824839+00:00",
-  "content_hash": "sha256:e9afcd25697adb76e2130f44afe5724e76f9975d155fdcfb7f869ada0d656916",
+  "created_at": "2026-12-15T07:51:45.084579+00:00",
+  "content_hash": "sha256:b16218a0ba0c3804e6125dbe9561daba1e6905778798ff2706a94a35cb7f2782",
   "signature": ""
 }
