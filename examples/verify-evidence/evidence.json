@@ -1,6 +1,6 @@
 {
-  "valqore_evidence_bundle": "2",
-  "engine_version": "1.22.1",
+  "valqore_evidence_bundle": "3",
+  "engine_version": "1.23.0",
   "ruleset_hash": "sha256:a15fe7c2035ffe65eaea5320705fc827ee10c31316a78d1ab709e4cbf71ab07a",
   "inputs": {
     "manifests": [
@@ -30,1129 +30,1129 @@
     {
       "rule_id": "AIG-001",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "INFO"
     },
     {
       "rule_id": "AIG-002",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-003",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-004",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-005",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-006",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-007",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-008",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-009",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-010",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-012",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-013",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-014",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-015",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-016",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-017",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-018",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-019",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-020",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-021",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-022",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-023",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-024",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-025",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-026",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-027",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-028",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-029",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-030",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-031",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-032",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-033",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-034",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-035",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-036",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-037",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "INFO"
     },
     {
       "rule_id": "AIG-038",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-039",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-040",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-041",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-042",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-043",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-044",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-045",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-046",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "AIG-047",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-048",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-049",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-050",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "AIG-051",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-052",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-053",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-054",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-055",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-056",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-057",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-058",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-059",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-060",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-061",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-062",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-063",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-064",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-065",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-066",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-067",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "AIG-068",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-069",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-070",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-071",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-072",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-073",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-074",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-075",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-076",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-077",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-078",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-079",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-080",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-081",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-082",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-083",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-084",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-085",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-086",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-087",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-088",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-089",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-090",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-091",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-092",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-093",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-094",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-095",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-096",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-097",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-098",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-099",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-100",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-101",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-102",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-103",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-104",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-105",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-106",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "AIG-107",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-108",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "AIG-109",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "AIG-110",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-111",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "AIG-112",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "AIG-113",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-114",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-115",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "AIG-116",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-117",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-118",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-119",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-120",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-121",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-122",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-123",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-124",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-125",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-126",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "AIG-127",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-128",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-129",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-130",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-131",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-132",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-133",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-134",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-135",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-136",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-137",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-138",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "AIG-139",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-140",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-141",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-142",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-143",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-144",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-145",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-146",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-147",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-148",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-149",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-150",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-151",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-152",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-153",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-154",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-155",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-156",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-157",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-158",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-159",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-160",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-161",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-162",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-163",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-164",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "AIG-165",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-166",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-167",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-168",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-169",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-170",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-171",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "AIG-172",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-173",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-174",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-175",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-176",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-177",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-178",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-179",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-180",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-181",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-182",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-183",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-184",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-185",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "AIG-186",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-187",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "AIG-188",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-001",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "LOW"
     },
     {
@@ -1170,7 +1170,7 @@
     {
       "rule_id": "CC-008",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
@@ -1182,49 +1182,49 @@
     {
       "rule_id": "CC-010",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-012",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-013",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "CC-017",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-026",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-027",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-028",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-029",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
@@ -1242,79 +1242,79 @@
     {
       "rule_id": "CC-032",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-034",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-035",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "CC-036",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "CC-038",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-044",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-045",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-049",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-050",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-051",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-052",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "LOW"
     },
     {
       "rule_id": "CC-053",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-055",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "MEDIUM"
     },
     {
@@ -1326,19 +1326,19 @@
     {
       "rule_id": "CC-057",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-065",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "LOW"
     },
     {
       "rule_id": "CC-071",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "HIGH"
     },
     {
@@ -1350,61 +1350,61 @@
     {
       "rule_id": "CC-076",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-077",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-078",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-079",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-080",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-081",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-082",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-083",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-084",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-085",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
@@ -1422,7 +1422,7 @@
     {
       "rule_id": "CC-088",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
@@ -1434,7 +1434,7 @@
     {
       "rule_id": "CC-090",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
@@ -1458,13 +1458,13 @@
     {
       "rule_id": "CC-094",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "CC-095",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "MEDIUM"
     },
     {
@@ -1488,13 +1488,13 @@
     {
       "rule_id": "CC-100",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "CC-101",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
@@ -1506,13 +1506,13 @@
     {
       "rule_id": "CC-103",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-104",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "MEDIUM"
     },
     {
@@ -1524,217 +1524,217 @@
     {
       "rule_id": "CC-108",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-109",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "CC-110",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "LOW"
     },
     {
       "rule_id": "CC-111",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-112",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "LOW"
     },
     {
       "rule_id": "CC-113",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "LOW"
     },
     {
       "rule_id": "CC-114",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "LOW"
     },
     {
       "rule_id": "CC-115",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-116",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-117",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "LOW"
     },
     {
       "rule_id": "CC-118",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-119",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "LOW"
     },
     {
       "rule_id": "CC-120",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-121",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-122",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-123",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-124",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-125",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-127",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-128",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-129",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-130",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-131",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "CC-132",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-133",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-134",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-135",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-136",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-137",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-138",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-139",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "CC-140",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-141",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-142",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-143",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-144",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
@@ -1746,7 +1746,7 @@
     {
       "rule_id": "CC-146",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "LOW"
     },
     {
@@ -1758,13 +1758,13 @@
     {
       "rule_id": "CC-151",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-152",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
@@ -1782,7 +1782,7 @@
     {
       "rule_id": "CC-155",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
@@ -1806,7 +1806,7 @@
     {
       "rule_id": "CC-163",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "LOW"
     },
     {
@@ -1818,49 +1818,49 @@
     {
       "rule_id": "CC-165",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-166",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "CC-167",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-168",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-169",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-170",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-171",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-172",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
@@ -1872,13 +1872,13 @@
     {
       "rule_id": "CC-174",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-175",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
@@ -1890,19 +1890,19 @@
     {
       "rule_id": "CC-183",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-184",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CC-185",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
@@ -1914,31 +1914,31 @@
     {
       "rule_id": "CC-SAVINGS-002",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-SAVINGS-003",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CC-SAVINGS-004",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "CC-SAVINGS-005",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "CC-SAVINGS-006",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
@@ -2010,7 +2010,7 @@
     {
       "rule_id": "CMP-031",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
@@ -2058,13 +2058,13 @@
     {
       "rule_id": "CS-005",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "CS-006",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "CRITICAL"
     },
     {
@@ -2142,7 +2142,7 @@
     {
       "rule_id": "CS-029",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "MEDIUM"
     },
     {
@@ -2154,13 +2154,13 @@
     {
       "rule_id": "CS-031",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "CS-032",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
@@ -2184,109 +2184,109 @@
     {
       "rule_id": "CS-PQC-003",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CS-PQC-008",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "CS-PQC-014",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "GPU-001",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "GPU-002",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "GPU-003",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "GPU-004",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "GPU-005",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "GPU-006",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "GPU-007",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "GPU-008",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "GPU-009",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "GPU-010",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "GR-001",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "GR-002",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "HIGH"
     },
     {
       "rule_id": "GR-003",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "LOW"
     },
     {
       "rule_id": "GR-004",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "GR-005",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
@@ -2298,37 +2298,37 @@
     {
       "rule_id": "GR-007",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "LOW"
     },
     {
       "rule_id": "GR-008",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "GR-009",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "GR-013",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "GR-014",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "LOW"
     },
     {
       "rule_id": "GR-016",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "LOW"
     },
     {
@@ -2340,13 +2340,13 @@
     {
       "rule_id": "GR-018",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "GR-019",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
@@ -2358,37 +2358,37 @@
     {
       "rule_id": "GR-021",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "GR-022",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "GR-023",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "GR-024",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "GR-025",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
       "rule_id": "GR-026",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
@@ -2430,13 +2430,13 @@
     {
       "rule_id": "K8S-044",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "K8S-045",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
@@ -2454,7 +2454,7 @@
     {
       "rule_id": "K8S-048",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
@@ -2478,7 +2478,7 @@
     {
       "rule_id": "NET-019",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
@@ -2526,7 +2526,7 @@
     {
       "rule_id": "NET-048",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
@@ -2592,7 +2592,7 @@
     {
       "rule_id": "OH-029",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
@@ -2670,7 +2670,7 @@
     {
       "rule_id": "OH-062",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
@@ -2682,67 +2682,67 @@
     {
       "rule_id": "OH-064",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "OH-065",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "OH-066",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "OH-067",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "OH-068",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "OH-069",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "OH-070",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "CRITICAL"
     },
     {
       "rule_id": "OH-071",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "OH-072",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "OH-073",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "OH-074",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
@@ -2772,13 +2772,13 @@
     {
       "rule_id": "SCS-005",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "HIGH"
     },
     {
       "rule_id": "SCS-006",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "MEDIUM"
     },
     {
@@ -2796,7 +2796,7 @@
     {
       "rule_id": "SCS-010",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
@@ -2826,7 +2826,7 @@
     {
       "rule_id": "SCS-016",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
@@ -2862,13 +2862,13 @@
     {
       "rule_id": "SCS-022",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_ASSESSED",
       "severity": "LOW"
     },
     {
       "rule_id": "SCS-023",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
@@ -2886,19 +2886,19 @@
     {
       "rule_id": "SCS-026",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
       "rule_id": "SCS-027",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
       "rule_id": "SCS-028",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "LOW"
     },
     {
@@ -3030,7 +3030,7 @@
     {
       "rule_id": "SP-068",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
@@ -3054,7 +3054,7 @@
     {
       "rule_id": "SP-074",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "MEDIUM"
     },
     {
@@ -3108,7 +3108,7 @@
     {
       "rule_id": "SP-092",
       "resource_id": "demo/payment-api",
-      "outcome": "PASS",
+      "outcome": "NOT_APPLICABLE",
       "severity": "HIGH"
     },
     {
@@ -3133,16 +3133,16 @@
   "verdict": "BLOCK",
   "controls": {
     "ai_finops": {
-      "FINOPS-VIS": "PASS",
-      "FINOPS-ALLOC": "PASS",
-      "FINOPS-BUDGET": "PASS",
-      "FINOPS-OUTPUT": "PASS",
-      "FINOPS-ROUTING": "PASS",
-      "FINOPS-CACHE": "PASS",
-      "FINOPS-RATE": "PASS",
-      "FINOPS-RETRY": "PASS",
-      "FINOPS-BATCH": "PASS",
-      "FINOPS-SUSTAIN": "PASS"
+      "FINOPS-VIS": "NOT_ASSESSED",
+      "FINOPS-ALLOC": "NOT_ASSESSED",
+      "FINOPS-BUDGET": "NOT_ASSESSED",
+      "FINOPS-OUTPUT": "NOT_ASSESSED",
+      "FINOPS-ROUTING": "NOT_ASSESSED",
+      "FINOPS-CACHE": "NOT_ASSESSED",
+      "FINOPS-RATE": "NOT_ASSESSED",
+      "FINOPS-RETRY": "NOT_ASSESSED",
+      "FINOPS-BATCH": "NOT_ASSESSED",
+      "FINOPS-SUSTAIN": "NOT_ASSESSED"
     },
     "cra": {
       "Art.14": "FAIL",
@@ -3162,28 +3162,28 @@
       "Art.24-26": "FAIL",
       "Art.28.3": "FAIL",
       "Art.28.4": "FAIL",
-      "Art.28.8": "PASS",
+      "Art.28.8": "NOT_ASSESSED",
       "Art.28-44": "FAIL",
       "Art.45": "NOT_ASSESSED"
     },
     "eu_ai_act": {
-      "Art.9": "PASS",
-      "Art.10": "PASS",
-      "Art.11": "PASS",
-      "Art.12": "PASS",
-      "Art.13": "PASS",
-      "Art.50": "PASS",
-      "Art.14": "PASS",
-      "Art.15": "PASS",
-      "Art.40": "PASS",
-      "Art.49": "PASS"
+      "Art.9": "NOT_ASSESSED",
+      "Art.10": "NOT_ASSESSED",
+      "Art.11": "NOT_ASSESSED",
+      "Art.12": "NOT_ASSESSED",
+      "Art.13": "NOT_ASSESSED",
+      "Art.50": "NOT_ASSESSED",
+      "Art.14": "NOT_ASSESSED",
+      "Art.15": "NOT_ASSESSED",
+      "Art.40": "NOT_ASSESSED",
+      "Art.49": "NOT_ASSESSED"
     },
     "fda_samd": {
-      "PCCP": "PASS",
-      "GMLP-HumanAI": "PASS",
-      "Transparency": "PASS",
-      "GMLP-Provenance": "PASS",
-      "RWP": "PASS"
+      "PCCP": "NOT_ASSESSED",
+      "GMLP-HumanAI": "NOT_ASSESSED",
+      "Transparency": "NOT_ASSESSED",
+      "GMLP-Provenance": "NOT_ASSESSED",
+      "RWP": "NOT_ASSESSED"
     },
     "fedramp": {
       "AC-6": "FAIL",
@@ -3201,8 +3201,8 @@
       "Art.25": "NOT_ASSESSED",
       "Art.32": "FAIL",
       "Art.30": "PASS",
-      "Art.35": "PASS",
-      "Art.22": "PASS",
+      "Art.35": "NOT_ASSESSED",
+      "Art.22": "NOT_ASSESSED",
       "Art.17": "PASS"
     },
     "hipaa": {
@@ -3225,37 +3225,37 @@
       "A.8.24": "NOT_ASSESSED"
     },
     "iso_42001": {
-      "4.1": "PASS",
-      "4.2": "PASS",
-      "5.1": "PASS",
-      "5.2": "PASS",
-      "6.1": "PASS",
-      "6.2": "PASS",
-      "7.1": "PASS",
-      "7.2": "PASS",
-      "7.3": "PASS",
-      "7.4": "PASS",
-      "8.1": "PASS",
-      "8.2": "PASS",
-      "8.3": "PASS",
-      "8.4": "PASS",
-      "9.1": "PASS",
-      "9.2": "PASS",
-      "9.3": "PASS",
-      "10.1": "PASS",
-      "10.2": "PASS"
+      "4.1": "NOT_ASSESSED",
+      "4.2": "NOT_ASSESSED",
+      "5.1": "NOT_ASSESSED",
+      "5.2": "NOT_ASSESSED",
+      "6.1": "NOT_ASSESSED",
+      "6.2": "NOT_ASSESSED",
+      "7.1": "NOT_ASSESSED",
+      "7.2": "NOT_ASSESSED",
+      "7.3": "NOT_ASSESSED",
+      "7.4": "NOT_ASSESSED",
+      "8.1": "NOT_ASSESSED",
+      "8.2": "NOT_ASSESSED",
+      "8.3": "NOT_ASSESSED",
+      "8.4": "NOT_ASSESSED",
+      "9.1": "NOT_ASSESSED",
+      "9.2": "NOT_ASSESSED",
+      "9.3": "NOT_ASSESSED",
+      "10.1": "NOT_ASSESSED",
+      "10.2": "NOT_ASSESSED"
     },
     "nist_ai_rmf": {
-      "GOVERN-1": "PASS",
-      "MAP-1": "PASS",
-      "MEASURE-1": "PASS",
-      "MANAGE-1": "PASS",
-      "MANAGE-2": "PASS",
-      "MAP-2": "PASS",
-      "GOVERN-2": "PASS"
+      "GOVERN-1": "NOT_ASSESSED",
+      "MAP-1": "NOT_ASSESSED",
+      "MEASURE-1": "NOT_ASSESSED",
+      "MANAGE-1": "NOT_ASSESSED",
+      "MANAGE-2": "NOT_ASSESSED",
+      "MAP-2": "NOT_ASSESSED",
+      "GOVERN-2": "NOT_ASSESSED"
     },
     "nist_csf": {
-      "ID.AM": "PASS",
+      "ID.AM": "NOT_ASSESSED",
       "PR.AC": "FAIL",
       "PR.DS": "NOT_ASSESSED",
       "PR.IR": "PASS",
@@ -3263,38 +3263,38 @@
       "RC.RP": "PASS"
     },
     "owasp_agentic": {
-      "AAI01": "PASS",
-      "AAI02": "PASS",
-      "AAI03": "PASS",
-      "AAI04": "PASS",
-      "AAI05": "PASS",
-      "AAI06": "PASS",
-      "AAI07": "PASS",
-      "AAI08": "PASS",
-      "AAI09": "PASS",
-      "AAI10": "PASS"
+      "AAI01": "NOT_ASSESSED",
+      "AAI02": "NOT_ASSESSED",
+      "AAI03": "NOT_ASSESSED",
+      "AAI04": "NOT_ASSESSED",
+      "AAI05": "NOT_ASSESSED",
+      "AAI06": "NOT_ASSESSED",
+      "AAI07": "NOT_ASSESSED",
+      "AAI08": "NOT_ASSESSED",
+      "AAI09": "NOT_ASSESSED",
+      "AAI10": "NOT_ASSESSED"
     },
     "owasp_llm": {
-      "LLM01": "PASS",
-      "LLM02": "PASS",
+      "LLM01": "NOT_ASSESSED",
+      "LLM02": "NOT_ASSESSED",
       "LLM03": "PASS",
-      "LLM06": "PASS",
-      "LLM07": "PASS",
-      "LLM08": "PASS",
-      "LLM09": "PASS",
-      "LLM10": "PASS"
+      "LLM06": "NOT_ASSESSED",
+      "LLM07": "NOT_ASSESSED",
+      "LLM08": "NOT_ASSESSED",
+      "LLM09": "NOT_ASSESSED",
+      "LLM10": "NOT_ASSESSED"
     },
     "owasp_mcp": {
-      "MCP01:2025": "PASS",
-      "MCP02:2025": "PASS",
-      "MCP03:2025": "PASS",
-      "MCP04:2025": "PASS",
-      "MCP05:2025": "PASS",
+      "MCP01:2025": "NOT_ASSESSED",
+      "MCP02:2025": "NOT_ASSESSED",
+      "MCP03:2025": "NOT_ASSESSED",
+      "MCP04:2025": "NOT_ASSESSED",
+      "MCP05:2025": "NOT_ASSESSED",
       "MCP06:2025": "NOT_ASSESSED",
-      "MCP07:2025": "PASS",
-      "MCP08:2025": "PASS",
-      "MCP09:2025": "PASS",
-      "MCP10:2025": "PASS"
+      "MCP07:2025": "NOT_ASSESSED",
+      "MCP08:2025": "NOT_ASSESSED",
+      "MCP09:2025": "NOT_ASSESSED",
+      "MCP10:2025": "NOT_ASSESSED"
     },
     "pci_dss": {
       "Req.1": "PASS",
@@ -3306,12 +3306,12 @@
       "Req.10": "PASS"
     },
     "pqc_migration": {
-      "CNSA2.NSS": "PASS",
+      "CNSA2.NSS": "NOT_ASSESSED",
       "CNSA2.SIG": "NOT_ASSESSED",
       "CNSA2.KEM": "NOT_ASSESSED",
       "CNSA2.SYM": "NOT_ASSESSED",
       "CNSA2.TLS": "NOT_ASSESSED",
-      "CNSA2.AT-REST": "PASS",
+      "CNSA2.AT-REST": "NOT_ASSESSED",
       "CNSA2.AGILITY": "NOT_ASSESSED"
     },
     "soc2": {
@@ -3329,32 +3329,33 @@
     },
     "sr_11_7": {
       "MRM-001": "FAIL",
-      "MRM-002": "PASS",
-      "MRM-003": "PASS",
-      "MRM-004": "PASS",
-      "MRM-005": "PASS",
-      "MRM-006": "PASS",
-      "MRM-007": "PASS",
+      "MRM-002": "NOT_ASSESSED",
+      "MRM-003": "NOT_ASSESSED",
+      "MRM-004": "NOT_ASSESSED",
+      "MRM-005": "NOT_ASSESSED",
+      "MRM-006": "NOT_ASSESSED",
+      "MRM-007": "NOT_ASSESSED",
       "MRM-008": "PASS",
-      "MRM-RFI-AGENTIC": "PASS",
-      "MRM-RFI-REPRODUCIBILITY": "PASS"
+      "MRM-RFI-AGENTIC": "NOT_ASSESSED",
+      "MRM-RFI-REPRODUCIBILITY": "NOT_ASSESSED"
     }
   },
-  "control_semantics": "evidence-required",
+  "control_semantics": "applied-evidence",
   "summary": {
     "total": 517,
-    "passed": 416,
+    "passed": 58,
     "warnings": 57,
     "failures": 35,
     "errors": 0,
     "info": 0,
-    "not_assessed": 9
+    "not_assessed": 49,
+    "not_applicable": 318
   },
   "source": {
     "kind": "kubernetes",
     "label": "pod.yaml"
   },
-  "created_at": "2026-12-15T07:51:45.084579+00:00",
-  "content_hash": "sha256:b16218a0ba0c3804e6125dbe9561daba1e6905778798ff2706a94a35cb7f2782",
+  "created_at": "2026-12-15T09:07:18.567580+00:00",
+  "content_hash": "sha256:b677b03ef0327e7dd2d258ca058f5af70173b9002c573b146fef83ab4116a239",
   "signature": ""
 }
