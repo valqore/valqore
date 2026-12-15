@@ -1,3 +1,4 @@
+# Expected verdict: BLOCK. Every image here is mutable or not pinned by digest.
 # Supply-chain risks Valqore catches before deploy.
 #
 # Try it:
