@@ -62,7 +62,7 @@ valqore agent-audit ./k8s/                 # who governs your AI agents?
 | **K8s admission control** | [`helm install` the `valqore-stack` chart](#30-second-cluster-install-kubernetes-native) | Cluster-wide enforcement via native `ValidatingAdmissionPolicy` |
 | **VS Code extension** | [`valqore-vscode`](https://docs.valqore.io) `.vsix` | Real-time CodeLens + hover + quick-fix in YAML / Terraform / Helm |
 | **Freelens K8s IDE** | [`freelens-valqore`](https://docs.valqore.io) extension | Resource-detail panels + cluster overview + right-click policy checks |
-| **MCP for Claude / Cursor** | `valqore mcp` | 137 governance tools your AI assistant can call |
+| **MCP for Claude / Cursor** | `valqore mcp` | 143 governance tools your AI assistant can call |
 
 ## 30-second cluster install (Kubernetes-native)
 
@@ -403,10 +403,12 @@ Mount your kubeconfig:
 - name: Valqore Gate
   run: |
     docker run --rm -v ${{ github.workspace }}:/work -w /work \
-      ghcr.io/valqore/engine:latest valqore evaluate ./ --score --fail-on block
+      ghcr.io/valqore/engine:latest valqore evaluate ./ --score || [ $? -eq 2 ]
 ```
 
-Exit code 1 on BLOCK verdict = PR fails.
+Exit code 1 (BLOCK) fails the PR. Exit code 2 (PASS_WITH_MONITORING) is let through here.
+
+> `evaluate` reads the Terraform below the folder you pass, but YAML and Dockerfiles only directly in it. Pass each folder that holds manifests, or use the [PR action](action/), which collects the changed files for you.
 
 ### Cost gate in pipeline
 
