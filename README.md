@@ -121,13 +121,13 @@ docker run --rm -v valqore-data:/app/data ghcr.io/valqore/engine-ai:1.13.6 valqo
 
 Every published image is cryptographically signed and carries an SPDX SBOM, so you can prove exactly what you're running. Install [cosign](https://docs.sigstore.dev/cosign/system_config/installation/), then:
 
-**Public image** (`ghcr.io/valqore/engine:1.23.0`) — keyless-signed in CI via Sigstore (GitHub OIDC + Rekor):
+**Public image** (`ghcr.io/valqore/engine:1.24.0`) — keyless-signed in CI via Sigstore (GitHub OIDC + Rekor):
 
 ```bash
-cosign verify ghcr.io/valqore/engine:1.23.0 \
+cosign verify ghcr.io/valqore/engine:1.24.0 \
   --certificate-identity-regexp 'https://github.com/valqore/valqore-engine/.*' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com
-cosign verify-attestation ghcr.io/valqore/engine:1.23.0 --type spdxjson \
+cosign verify-attestation ghcr.io/valqore/engine:1.24.0 --type spdxjson \
   --certificate-identity-regexp 'https://github.com/valqore/valqore-engine/.*' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com
 ```
@@ -403,12 +403,12 @@ Mount your kubeconfig:
 - name: Valqore Gate
   run: |
     docker run --rm -v ${{ github.workspace }}:/work -w /work \
-      ghcr.io/valqore/engine:latest valqore evaluate ./ --score || [ $? -eq 2 ]
+      ghcr.io/valqore/engine:latest valqore evaluate ./ --recursive --score || [ $? -eq 2 ]
 ```
 
 Exit code 1 (BLOCK) fails the PR. Exit code 2 (PASS_WITH_MONITORING) is let through here.
 
-> `evaluate` reads the Terraform below the folder you pass, but YAML and Dockerfiles only directly in it. Pass each folder that holds manifests, or use the [PR action](action/), which collects the changed files for you.
+> `--recursive` (1.24.0 and later) reads the YAML and Dockerfiles in subfolders too. The [PR action](action/) collects the changed files for you.
 
 ### Cost gate in pipeline
 

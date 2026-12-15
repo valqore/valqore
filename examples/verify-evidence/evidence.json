@@ -1,7 +1,7 @@
 {
   "valqore_evidence_bundle": "3",
-  "engine_version": "1.23.0",
-  "ruleset_hash": "sha256:a15fe7c2035ffe65eaea5320705fc827ee10c31316a78d1ab709e4cbf71ab07a",
+  "engine_version": "1.24.0",
+  "ruleset_hash": "sha256:7e88311e1c51616eb0acaab27c370eb8e19df0e7166d431860ec0a435cc1cca5",
   "inputs": {
     "manifests": [
       {
@@ -3355,7 +3355,7 @@
     "kind": "kubernetes",
     "label": "pod.yaml"
   },
-  "created_at": "2026-12-15T09:07:18.567580+00:00",
-  "content_hash": "sha256:b677b03ef0327e7dd2d258ca058f5af70173b9002c573b146fef83ab4116a239",
+  "created_at": "2026-12-15T15:51:33.922574+00:00",
+  "content_hash": "sha256:5a26692476f8ecdac3f75d9fc5e23be8f94c90c655f2e1048ce4a06bad61d1d8",
   "signature": ""
 }
