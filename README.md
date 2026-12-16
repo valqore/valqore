@@ -84,9 +84,9 @@ kubectl get valqorepolicy enforce-owasp-agentic -o jsonpath='{.status.readyVAPs}
 
 Flip `action: Warn` → `action: Deny` when you're confident, then watch the API server reject unannotated agent workloads at admission time.
 
-> **Before you use `Deny` or uninstall:** the packs `cra`, `dora` and part of `focus_1_3` apply to every pod, the cluster's
-> own included. Keep them on `Warn` in chart 0.3.0. To uninstall, run `kubectl delete valqorepolicy --all` first, or the
-> rules stay in force. [Details](https://docs.valqore.io/integrations/kubernetes-admission)
+> **Before you use `Deny`:** the packs `cra`, `dora` and part of `focus_1_3` apply to every pod outside `kube-system` and the
+> operator's namespace. Label a namespace `valqore.io/exempt=true` to keep it out. Coming from chart 0.3.0, do not use
+> `helm upgrade`: [read this first](https://docs.valqore.io/integrations/kubernetes-admission#coming-from-030).
 
 **Key differentiators:**
 - **GreenOps built-in** — CO2e emissions per workload, greener region suggestions, carbon budgets, GPU emissions tracking. 77 cloud regions with grid carbon intensity data.
