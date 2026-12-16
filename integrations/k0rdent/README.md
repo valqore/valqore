@@ -11,7 +11,7 @@ exactly what a sovereign or regulated k0rdent deployment needs.
 
 | File | Purpose |
 |---|---|
-| `valqore-servicetemplate.yaml` | k0rdent `ServiceTemplate` + OCI `HelmRepository` wrapping the signed `valqore-stack` chart |
+| `valqore-servicetemplate.yaml` | k0rdent `ServiceTemplate` + OCI `HelmRepository` wrapping the public `valqore-stack` chart |
 | `catalog-entry.yaml` | Catalog metadata for a k0rdent Catalog submission |
 
 ## 1. Register the service (management cluster)
@@ -21,7 +21,7 @@ kubectl apply -f valqore-servicetemplate.yaml
 ```
 
 This registers `valqore-stack` as a deployable k0rdent service, sourced from the
-public, cosign-signed OCI chart at `oci://ghcr.io/valqore/charts`.
+public OCI chart at `oci://ghcr.io/valqore/charts`.
 
 ## 2. Deploy onto a managed cluster
 

@@ -2,7 +2,7 @@
 #
 # Registers Valqore as a k0rdent-managed service so the deterministic governance
 # engine + admission control can be deployed onto any k0rdent-provisioned cluster
-# from the Catalog. It wraps the public, signed valqore-stack Helm chart — nothing
+# from the Catalog. It wraps the public valqore-stack Helm chart — nothing
 # proprietary, nothing that phones home.
 #
 # NOTE: match `apiVersion` to your k0rdent release (k0rdent.mirantis.com/v1beta1
@@ -23,12 +23,12 @@ spec:
       # engine image version). Check `oci://ghcr.io/valqore/charts/valqore-stack`
       # for the latest before pinning.
       chart: valqore-stack
-      version: "0.3.0"
+      version: "0.4.0"
       sourceRef:
         kind: HelmRepository
         name: valqore-oci
 ---
-# The OCI HelmRepository the ServiceTemplate pulls the signed chart from.
+# The OCI HelmRepository the ServiceTemplate pulls the chart from.
 apiVersion: source.toolkit.fluxcd.io/v1
 kind: HelmRepository
 metadata:
