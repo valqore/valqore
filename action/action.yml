@@ -13,7 +13,7 @@ branding:
 inputs:
   engine-version:
     description: "ghcr.io/valqore/engine tag to scan with"
-    default: "1.25.3"
+    default: "1.25.4"
   fail-on:
     description: "When to fail the check: block (verdict BLOCK) or never"
     default: "block"
