@@ -41,8 +41,6 @@ spec:
         namespace: valqore-system
         template: valqore-stack
         values: |
-          webhook:
-            enabled: true          # native ValidatingAdmissionPolicy enforcement
           policies:
             - name: enforce-owasp-agentic
               pack: owasp_agentic
