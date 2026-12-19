@@ -39,7 +39,7 @@ server gets a 🔴 BLOCK comment naming the exact rules — and, by default, a f
 
 | Input | Default | What it does |
 |---|---|---|
-| `engine-version` | `1.25.7` | `ghcr.io/valqore/engine` tag to scan with |
+| `engine-version` | `1.25.8` | `ghcr.io/valqore/engine` tag to scan with |
 | `fail-on` | `block` | `block` fails the check on a BLOCK verdict; `never` reports only |
 | `comment` | `true` | Post/update the sticky PR comment |
 | `evidence-bundle` | `true` | Emit + upload the reproducible evidence bundle artifact |
@@ -64,7 +64,7 @@ of exactly what the rules saw and every outcome, uploaded as the `valqore-eviden
 Re-run it anywhere:
 
 ```bash
-docker run --rm -v "$PWD:/w" ghcr.io/valqore/engine:1.25.7 valqore verify /w/valqore-evidence.json
+docker run --rm -v "$PWD:/w" ghcr.io/valqore/engine:1.25.8 valqore verify /w/valqore-evidence.json
 ```
 
 If it reproduces byte-for-byte, the PR verdict was true. That's the difference between a
